@@ -1,0 +1,6 @@
+@HealthPay360Billing_HostAddress = http://localhost:5001
+
+GET {{HealthPay360Billing_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
