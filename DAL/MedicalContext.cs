@@ -14,8 +14,9 @@ namespace HealthPay360Billing.DAL
 
         public DbSet<InsuranceClaims> Claims { get; set; }
 
-        public DbSet<InsuranceProvider> providers { get; set; }  
+        public DbSet<InsuranceProvider> providers { get; set; }
 
+        public DbSet<Patient> Patient { get; set; }
         public DbSet<InsuranceClaims> InsuranceClaims { get; set; }
 
         public DbSet<ClaimItem> ClaimItems { get; set; }

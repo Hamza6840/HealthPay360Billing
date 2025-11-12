@@ -1,4 +1,6 @@
 using HealthPay360Billing.DAL;
+using HealthPay360Billing.Repository;
+using HealthPay360Billing.Services;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -13,6 +15,9 @@ builder.Services.AddDbContext<MedicalContext>(x =>
 {
     x.UseSqlServer(builder.Configuration.GetConnectionString("Conn"));
 });
+
+builder.Services.AddScoped<IPatientRepository, PatientRepository>();
+builder.Services.AddScoped<IPatientService, PatientService>();
 
 var app = builder.Build();
 
